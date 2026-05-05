@@ -1,0 +1,23 @@
+# Uploaded student/faculty files — don't commit these
+assets/uploads/submissions/
+assets/uploads/assignments/
+
+# Keep the uploads folder itself (with .gitkeep)
+!assets/uploads/.gitkeep
+
+# Sensitive config (optional — comment out if you want to push with XAMPP defaults)
+# config/db.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# PHP logs
+*.log
+error_log
